@@ -1,0 +1,30 @@
+# 1. AJOUTER CE BLOC (RÉSOLUTION DE L'ERREUR SDK)
+environment:
+  sdk: '>=3.1.0 <4.0.0' # Assure la compatibilité avec les versions récentes de Dart
+
+name: landing_widgets
+description: A new Flutter project.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+# Les dépendances Flutter habituelles suivent ici
+dependencies:
+  flutter:
+    sdk: flutter
+  # flutter_svg: ^2.0.7 # Décommentez si vous utilisez des icônes SVG
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# 2. VÉRIFIER CETTE SECTION (DÉCLARATION DES ASSETS)
+flutter:
+  uses-material-design: true
+
+  # Déclaration des dossiers (Tâche 4.1)
+  assets: # Indentation : 2 espaces
+    - assets/images/ # Indentation : 4 espaces
+    - assets/icons/  # 4 espaces
+    - assets/fonts/  # 4 espaces
